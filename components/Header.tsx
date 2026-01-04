@@ -53,7 +53,7 @@ const Header: React.FC<HeaderProps> = ({ onNavigate, currentView, notifications,
           </div>
           <div className="flex flex-col">
             <span className="text-xl font-extrabold tracking-tight text-slate-900 leading-none">
-                Gov<span className="text-blue-600">Sentinel</span>
+                Gov<span className="text-blue-600">Auditor</span>
             </span>
             <span className="text-[9px] font-bold text-slate-500 tracking-[0.2em] uppercase mt-1.5">
                 Federal Intelligence Unit
